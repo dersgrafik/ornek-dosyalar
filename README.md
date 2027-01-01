@@ -1,6 +1,6 @@
 # Ders Grafik örnek dosyaları
 
-[dersgrafik.com](https://www.dersgrafik.com) derslerinde kullanılan çalışma dosyaları. Her ZIP, adını taşıdığı dersin Illustrator (.ai) dosyasını içerir.
+[dersgrafik.com](https://www.dersgrafik.com) derslerinin konularıyla ilgili örnek çalışma dosyaları. Her ZIP bir Illustrator (.ai) dosyası içerir. Bazı dosyalar videodaki çalışmanın birebir aynısı değildir.
 
 Dosyaları derslerle birlikte çalışmak ve öğrenmek için ücretsiz kullanabilirsiniz. Dersi anlatan sayfa ve video için siteyi ziyaret edin.
 
